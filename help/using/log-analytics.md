@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Implementation
 source-git-commit: b6221d5efb5aecba4c9081939487591676dd3d23
 workflow-type: tm+mt
-source-wordcount: 856
+source-wordcount: '856'
 ht-degree: 0%
-
 ---
-
 # Iniciar sesión en Adobe Analytics{#log-in-to-adobe-analytics}
 
 Compruebe que es miembro del grupo Acceso a servicio Web de Adobe Analytics. Complete este paso antes de iniciar sesión para configurar los informes de Adobe Analytics y hacer coincidir las variables de los informes de Adobe Analytics con los eventos de Adobe Dynamic Media Classic. Los miembros de este grupo pueden acceder a todos los informes de los grupos de informes especificados. Realice esta acción mediante la API de servicios web de Experience Cloud, independientemente de los permisos configurados en la interfaz. Para agregar un miembro al grupo, en Adobe Analytics, ve a **[!UICONTROL Herramientas de administración]** > **[!UICONTROL Administración de usuarios]** > **[!UICONTROL Editar grupos]**.
@@ -58,7 +56,7 @@ Integre Dynamic Media Classic con OAuth de Adobe Analytics. La integración de A
 
    ![Crear un nuevo proyecto](assets/analytics-oauth1.png)
 
-1. Seleccione una de las siguientes opciones:
+1. Select tiene una de las siguientes opciones:
 
    * En la parte superior de la página, en la ficha **[!UICONTROL Inicio]**, seleccione **[!UICONTROL Crear un nuevo proyecto]**.
    * En la parte superior de la página, seleccione la pestaña **[!UICONTROL Proyectos]**. Cerca de la esquina derecha de la página, seleccione **[!UICONTROL Crear un nuevo proyecto]**.
@@ -84,7 +82,7 @@ Integre Dynamic Media Classic con OAuth de Adobe Analytics. La integración de A
 1. En el panel de navegación, en la parte izquierda de la página Adobe Analytics, en **[!UICONTROL Credenciales]**, seleccione **[!UICONTROL OAuth Web]**.
 1. En **[!UICONTROL Detalles de credencial]**, haga lo siguiente:
    * En **[!UICONTROL ID de cliente]**, seleccione **[!UICONTROL Copiar]** para copiar el valor. Necesita este valor para la configuración posterior de Analytics en la aplicación de escritorio de Dynamic Media Classic.
-   * En **[!UICONTROL Secreto de cliente]**, seleccione **[!UICONTROL Recuperar secreto de cliente]** para mostrar el valor asociado. Seleccione **[!UICONTROL Copiar]** para copiar el valor. Necesita este valor para la configuración posterior de Adobe Analytics en la aplicación de escritorio de Dynamic Media Classic.
+   * En **[!UICONTROL Secreto de cliente]**, seleccione **[!UICONTROL Recuperar secreto de cliente]** para mostrar el valor asociado. Select **[!UICONTROL Copiar]** para copiar el valor. Necesita este valor para la configuración posterior de Adobe Analytics en la aplicación de escritorio de Dynamic Media Classic.
 
 ## Configuración de Adobe Analytics en Adobe Dynamic Media Classic {#configure-analytics-in-dmc}
 
@@ -115,7 +113,7 @@ Integre Dynamic Media Classic con OAuth de Adobe Analytics. La integración de A
    >
    >De manera predeterminada, el usuario debe tener en cuenta que las listas desplegables **[!UICONTROL COMPANIES]** y **[!UICONTROL SUITES]** están vacías. Como tal, el usuario debe seleccionar un valor de cada lista.
 
-1. Seleccione **[!UICONTROL Aceptar]** para guardar la configuración.
+1. Select **[!UICONTROL Aceptar]** para que pueda guardar la configuración.
 
    >[!NOTE]
    >
